@@ -11,3 +11,5 @@ A modern web-based application designed for managing after-school club activitie
 ## Deployment
 * Front-end hosted via GitHub Pages.
 * Back-end API hosted via Render.com.
+## Student Information
+Student ID: M01006574
