@@ -1,3 +1,7 @@
 # M01006574-after-school-frontend
 ## Project Overview
 A modern web-based application designed for managing after-school club activities, built using Vue.js and Express.js.
+## Features
+* Interactive lesson catalog with live inventory tracking
+* Real-time shopping cart and checkout system
+* Fully responsive user interface
