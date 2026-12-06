@@ -5,3 +5,6 @@ A modern web-based application designed for managing after-school club activitie
 * Interactive lesson catalog with live inventory tracking
 * Real-time shopping cart and checkout system
 * Fully responsive user interface
+## Installation & Setup
+1. Clone the repository locally.
+2. Open index.html in your browser or run via a local development server.
